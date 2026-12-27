@@ -1,0 +1,8 @@
+{
+  "name": "Forest Recreation",
+  "description": "A playable 3D first-person forest survival game featuring exploration, resource gathering, crafting, building, survival stats, and a dynamic day/night cycle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

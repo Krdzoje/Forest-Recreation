@@ -1,0 +1,191 @@
+{
+  "schemaVersion": "1.1",
+  "project": "FOREST RECREATION",
+  "updated": "2026-12-26",
+  "engines": {
+    "renderer": "Three.js 0.188.0 (WebGL2 + EffectComposer Post-Processing)",
+    "physics": "Rapier3D Compat (@dimforge/rapier3d-compat)",
+    "audio": "Web Audio API 3D Positional Audio (5-channel mixer + DynamicsCompressor + PannerNode)",
+    "voice": "Kokoro TTS Audio Importer + Prerecorded Voice Narration System"
+  },
+  "assets": [
+    {
+      "id": "hdri_birchwood",
+      "category": "hdri",
+      "path": "./assets/hdri/birchwood_1k.hdr",
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/birchwood",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1k HDR",
+      "installed": true
+    },
+    {
+      "id": "tex_bark_brown_02",
+      "category": "texture_pbr",
+      "path": "./assets/textures/bark_brown_02/",
+      "files": ["diff.jpg", "nor_gl.jpg", "rough.jpg"],
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/bark_brown_02",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1024x1024 JPG",
+      "installed": true,
+      "usage": "Pine tree trunks, fallen logs, stumps"
+    },
+    {
+      "id": "tex_bark_willow",
+      "category": "texture_pbr",
+      "path": "./assets/textures/bark_willow/",
+      "files": ["diff.jpg", "nor_gl.jpg", "rough.jpg"],
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/bark_willow",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1024x1024 JPG",
+      "installed": true,
+      "usage": "Deciduous & birch tree trunks for species variety"
+    },
+    {
+      "id": "tex_brown_mud_leaves_01",
+      "category": "texture_pbr",
+      "path": "./assets/textures/brown_mud_leaves_01/",
+      "files": ["diff.jpg", "nor_gl.jpg", "rough.jpg"],
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/brown_mud_leaves_01",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1024x1024 JPG",
+      "installed": true,
+      "usage": "Mud trails, wet banks, debris floor"
+    },
+    {
+      "id": "tex_forest_ground_04",
+      "category": "texture_pbr",
+      "path": "./assets/textures/forest_ground_04/",
+      "files": ["diff.jpg", "nor_gl.jpg", "rough.jpg"],
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1024x1024 JPG",
+      "installed": true,
+      "usage": "Primary woodland floor, mossy loam & terrain chunks"
+    },
+    {
+      "id": "tex_cliff_side",
+      "category": "texture_pbr",
+      "path": "./assets/textures/cliff_side/",
+      "files": ["diff.jpg", "nor_gl.jpg", "rough.jpg"],
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/cliff_side",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1024x1024 JPG",
+      "installed": true,
+      "usage": "Boulders, rocky cliffs, flint ridge, stone pickups"
+    },
+    {
+      "id": "tex_wood_planks",
+      "category": "texture_pbr",
+      "path": "./assets/textures/wood_planks/",
+      "files": ["diff.jpg", "nor_gl.jpg", "rough.jpg"],
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/wood_planks",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1024x1024 JPG",
+      "installed": true,
+      "usage": "Shelters, docks, boats, cabins, wooden handles"
+    },
+    {
+      "id": "model_boulder_01",
+      "category": "model_gltf",
+      "path": "./assets/models/boulder_01/boulder_01_1k.gltf",
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/boulder_01",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1k GLTF + ARM + Normal GL",
+      "installed": true,
+      "usage": "Hero wilderness boulders and rocky shoreline outcrops"
+    },
+    {
+      "id": "model_dead_tree_trunk_02",
+      "category": "model_gltf",
+      "path": "./assets/models/dead_tree_trunk_02/dead_tree_trunk_02_1k.gltf",
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/dead_tree_trunk_02",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1k GLTF + ARM + Normal GL",
+      "installed": true,
+      "usage": "Fallen weathered trunks and mossy deadwood props"
+    },
+    {
+      "id": "model_fern_02",
+      "category": "model_gltf",
+      "path": "./assets/models/fern_02/fern_02_1k.gltf",
+      "source": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/a/fern_02",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "resolution": "1k GLTF + ARM + Normal GL",
+      "installed": true,
+      "usage": "Instanced hero woodland ferns around glades and clearings"
+    },
+    {
+      "id": "model_player_survivor",
+      "category": "model_character_glb",
+      "path": "./assets/models/player/survivor.glb",
+      "source": "Three.js Official Examples (readyplayer.me.glb)",
+      "sourceUrl": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/readyplayer.me.glb",
+      "license": "MIT (Three.js repository) / Ready Player Me sample avatar",
+      "resolution": "1.8 MB GLB — full human face, eyes, beard, outfit, hands & boots, 1:1m Y-up skeleton",
+      "installed": true,
+      "usage": "Third-person human survivor character model with sculpted survival backpack and rest-pose skeletal animation"
+    }
+  ],
+  "optionalDropInSlots": {
+    "ambientCG": {
+      "directory": "./assets/textures/",
+      "license": "CC0 1.0 Universal",
+      "sourceUrl": "https://ambientcg.com/",
+      "recommendedIds": ["Bark007", "Moss001", "Ground037", "Mud002", "Rock035"]
+    },
+    "mixamoAnimations": {
+      "directory": "./assets/animations/",
+      "license": "Adobe Mixamo Royalty-Free (per Adobe Terms)",
+      "sourceUrl": "https://www.mixamo.com/",
+      "enabled": false,
+      "expectedFiles": {
+        "idle": "player_idle.glb",
+        "walk": "player_walk.glb",
+        "run": "player_run.glb",
+        "jump": "player_jump.glb",
+        "chop": "player_chop.glb"
+      }
+    },
+    "audioSamples": {
+      "directory": "./assets/audio/",
+      "license": "CC0 / Licensed Free Audio (e.g. Freesound CC0, Sonniss GDC)",
+      "enabled": false,
+      "expectedFiles": {
+        "wind": "forest_wind.ogg",
+        "rain": "forest_rain.ogg",
+        "thunder": "thunder_distant.ogg",
+        "campfire": "campfire_loop.ogg",
+        "footstep_dirt": "footstep_dirt.ogg",
+        "footstep_water": "footstep_water.ogg",
+        "chop": "axe_chop.ogg",
+        "tree_crack": "tree_crack.ogg",
+        "tree_impact": "tree_impact.ogg",
+        "plane_impact": "plane_crash.ogg",
+        "wolf": "wolf_growl.ogg",
+        "bear": "bear_roar.ogg",
+        "deer": "deer_call.ogg"
+      }
+    },
+    "voiceNarration": {
+      "directory": "./assets/voice/",
+      "generator": "Kokoro TTS (Apache-2.0) or prerecorded voice actor audio",
+      "enabled": false,
+      "lines": {
+        "intro_flight": "intro_flight.mp3",
+        "intro_turbulence": "intro_turbulence.mp3",
+        "intro_impact": "intro_impact.mp3",
+        "intro_wake": "intro_wake.mp3"
+      }
+    }
+  }
+}
